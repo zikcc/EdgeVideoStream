@@ -1,0 +1,9 @@
+[submodule "MiniCommStack"]
+	path = MiniCommStack
+	url = https://github.com/zikcc/MiniCommStack.git
+[submodule "nginx-streaming-demos"]
+	path = nginx-streaming-demos
+	url = https://github.com/zikcc/nginx-streaming-demos.git
+[submodule "VisionStream"]
+	path = VisionStream
+	url = https://github.com/zikcc/VisionStream.git
